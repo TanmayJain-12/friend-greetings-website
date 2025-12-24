@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greetings</title>
+  <style>
+    body{
+      height:90vh;
+      width:90vw;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+    }
+    .name , .submit-btn{
+      padding:10px;
+      font-size:1.5rem;
+      margin:10px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .result-space{
+      text-align:center;
+      font-size:5rem;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <input class="name" placeholder="Enter your name" id="name"/>
+  <button onclick="greetings();" class="submit-btn">Submit</button>
+  <p class="result-space"></p>
+
+  <script>
+    function greetings(){
+      const inputElement = document.querySelector('.name').value;
+      const input = inputElement.toUpperCase();
+      
+      document.body.innerHTML = `<p class="result-space">FUCK YOU ${input}</p>`;
+    }
+  </script>
+</body>
+</html>
